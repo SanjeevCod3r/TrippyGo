@@ -11,6 +11,8 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs'
 import { Badge } from '@/components/ui/badge'
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogFooter, DialogDescription } from '@/components/ui/dialog'
 import { toast } from 'sonner'
+import SiteHeader from '@/components/site-header'
+import SiteFooter from '@/components/site-footer'
 import { 
   MapPin, Calendar, Clock, Car, Users, Phone, Mail, User, 
   Plane, Building2, Route, ChevronRight, Star, Shield, 
@@ -58,7 +60,7 @@ function Header() {
     <header className="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md shadow-sm">
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-16">
-          <a href="/" className="flex items-center gap-2">
+          <a href="/home" className="flex items-center gap-2">
             <div className="w-10 h-10 bg-primary rounded-lg flex items-center justify-center">
               <Navigation className="w-6 h-6 text-white" />
             </div>
@@ -70,7 +72,7 @@ function Header() {
             <a href="/fleet" className="text-gray-600 hover:text-primary transition-colors">Fleet</a>
             <a href="/blog" className="text-gray-600 hover:text-primary transition-colors">Blog</a>
             <a href="/contact" className="text-gray-600 hover:text-primary transition-colors">Contact</a>
-            <a href="#why-us" className="text-gray-600 hover:text-primary transition-colors">Why Us</a>
+            <a href="/why-us" className="text-gray-600 hover:text-primary transition-colors">Why Us</a>
           </nav>
 
           <div className="hidden md:flex items-center gap-4">
@@ -116,7 +118,7 @@ function Header() {
                 <a href="/fleet" className="px-4 py-2 text-gray-600 hover:bg-gray-50">Fleet</a>
                 <a href="/blog" className="px-4 py-2 text-gray-600 hover:bg-gray-50">Blog</a>
                 <a href="/contact" className="px-4 py-2 text-gray-600 hover:bg-gray-50">Contact</a>
-                <a href="#why-us" className="px-4 py-2 text-gray-600 hover:bg-gray-50">Why Us</a>
+                <a href="/why-us" className="px-4 py-2 text-gray-600 hover:bg-gray-50">Why Us</a>
                 {user ? (
                   <>
                     <a href="/my-bookings" className="px-4 py-2 text-gray-600 hover:bg-gray-50">My Bookings</a>
@@ -1082,7 +1084,7 @@ function Footer() {
               <li><a href="/fleet" className="hover:text-white">Fleet</a></li>
               <li><a href="/blog" className="hover:text-white">Blog</a></li>
               <li><a href="/contact" className="hover:text-white">Contact</a></li>
-              <li><a href="#why-us" className="hover:text-white">Why Us</a></li>
+              <li><a href="/why-us" className="hover:text-white">Why Us</a></li>
               <li><a href="/admin" className="hover:text-white">Admin Panel</a></li>
             </ul>
           </div>
@@ -1126,14 +1128,14 @@ export default function App() {
 
   return (
     <div className="min-h-screen">
-      <Header />
+      <SiteHeader />
       <main>
         <HeroSection onBookingSuccess={handleBookingSuccess} />
         <PackagesSection onBookingSuccess={handleBookingSuccess} />
         <FleetSection onBookingSuccess={handleBookingSuccess} />
         <WhyUsSection />
       </main>
-      <Footer />
+      <SiteFooter />
     </div>
   )
 }

@@ -10,6 +10,8 @@ import { Label } from '@/components/ui/label'
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select'
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogFooter, DialogDescription } from '@/components/ui/dialog'
 import { toast } from 'sonner'
+import SiteHeader from '@/components/site-header'
+import SiteFooter from '@/components/site-footer'
 import { 
   Navigation, Car, Users, Route, Phone, Mail, User,
   ArrowLeft, Calendar, Search, CreditCard, Truck, Bus
@@ -435,7 +437,7 @@ export default function FleetPage() {
 
   return (
     <div className="min-h-screen bg-gray-50">
-      <Header />
+      <SiteHeader />
 
       {/* Hero Section */}
       <section className="bg-gradient-to-r from-orange-500 to-red-600 text-white py-16">
@@ -562,6 +564,7 @@ export default function FleetPage() {
           setSelectedVehicle(null)
         }}
       />
+      <SiteFooter />
     </div>
   )
 }

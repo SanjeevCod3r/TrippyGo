@@ -9,6 +9,8 @@ import { Label } from '@/components/ui/label'
 import { Textarea } from '@/components/ui/textarea'
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select'
 import { toast } from 'sonner'
+import SiteHeader from '@/components/site-header'
+import SiteFooter from '@/components/site-footer'
 import { 
   Navigation, Mail, Phone, MapPin, Clock, Send, ArrowLeft,
   MessageSquare, User, Building2
@@ -129,7 +131,7 @@ export default function ContactPage() {
 
   return (
     <div className="min-h-screen bg-gray-50">
-      <Header />
+      <SiteHeader />
 
       {/* Hero Section */}
       <section className="bg-gradient-to-r from-teal-600 to-cyan-600 text-white py-16">
@@ -367,6 +369,7 @@ export default function ContactPage() {
           </motion.div>
         </div>
       </section>
+      <SiteFooter />
     </div>
   )
 }

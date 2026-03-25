@@ -7,6 +7,8 @@ import { Button } from '@/components/ui/button'
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
 import { Badge } from '@/components/ui/badge'
 import { toast } from 'sonner'
+import SiteHeader from '@/components/site-header'
+import SiteFooter from '@/components/site-footer'
 import { 
   Navigation, LogOut, User, ArrowLeft, Car, Package, Truck,
   MapPin, Calendar, Clock, Phone, Mail, ChevronRight
@@ -103,32 +105,7 @@ export default function MyBookingsPage() {
 
   return (
     <div className="min-h-screen bg-gray-50">
-      {/* Header */}
-      <header className="bg-white shadow-sm">
-        <div className="container mx-auto px-4">
-          <div className="flex items-center justify-between h-16">
-            <div className="flex items-center gap-4">
-              <a href="/" className="flex items-center gap-2">
-                <div className="w-10 h-10 bg-primary rounded-lg flex items-center justify-center">
-                  <Navigation className="w-6 h-6 text-white" />
-                </div>
-                <span className="text-xl font-bold text-primary">Voyage</span>
-              </a>
-            </div>
-
-            <div className="flex items-center gap-4">
-              <div className="flex items-center gap-2 text-gray-600">
-                <User className="w-5 h-5" />
-                <span className="hidden md:inline">{user?.name || user?.email}</span>
-              </div>
-              <Button variant="outline" size="sm" onClick={handleLogout}>
-                <LogOut className="w-4 h-4 mr-2" />
-                Logout
-              </Button>
-            </div>
-          </div>
-        </div>
-      </header>
+      <SiteHeader />
 
       {/* Main Content */}
       <main className="container mx-auto px-4 py-8">
@@ -250,6 +227,7 @@ export default function MyBookingsPage() {
           </div>
         )}
       </main>
+      <SiteFooter />
     </div>
   )
 }

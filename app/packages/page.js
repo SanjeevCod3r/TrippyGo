@@ -9,6 +9,8 @@ import { Input } from '@/components/ui/input'
 import { Label } from '@/components/ui/label'
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogFooter, DialogDescription } from '@/components/ui/dialog'
 import { toast } from 'sonner'
+import SiteHeader from '@/components/site-header'
+import SiteFooter from '@/components/site-footer'
 import { 
   Navigation, Star, Clock, MapPin, Check, X, Phone, Mail, User,
   ArrowLeft, Calendar, Users, ChevronRight, Search, CreditCard
@@ -506,7 +508,7 @@ export default function PackagesPage() {
 
   return (
     <div className="min-h-screen bg-gray-50">
-      <Header />
+      <SiteHeader />
 
       {/* Hero Section */}
       <section className="bg-gradient-to-r from-primary to-blue-700 text-white py-16">
@@ -631,6 +633,7 @@ export default function PackagesPage() {
         onClose={() => setShowBookingModal(false)}
         packageData={bookingPackage}
       />
+      <SiteFooter />
     </div>
   )
 }

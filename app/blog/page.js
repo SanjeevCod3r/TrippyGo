@@ -11,6 +11,8 @@ import {
   Navigation, Calendar, Clock, User, ArrowLeft, Search, 
   Facebook, Twitter, Linkedin, Share2, Heart, MessageCircle, Eye
 } from 'lucide-react'
+import SiteHeader from '@/components/site-header'
+import SiteFooter from '@/components/site-footer'
 
 // Animation variants
 const fadeInUp = {
@@ -246,7 +248,7 @@ export default function BlogPage() {
 
   return (
     <div className="min-h-screen bg-gray-50">
-      <Header />
+      <SiteHeader />
 
       {/* Hero Section */}
       <section className="bg-gradient-to-r from-purple-600 to-indigo-600 text-white py-16">
@@ -386,6 +388,7 @@ export default function BlogPage() {
         onClose={() => setShowDetailModal(false)}
         blogPost={selectedPost}
       />
+      <SiteFooter />
     </div>
   )
 }
